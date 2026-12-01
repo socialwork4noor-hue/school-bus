@@ -1,0 +1,7 @@
+{
+  "name": "school-bus",
+  "main": "index.js",
+  "compatibility_date": "2025-11-01",
+  "durable_objects": { "bindings": [{ "name": "BUS", "class_name": "Bus" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Bus"] }]
+}
